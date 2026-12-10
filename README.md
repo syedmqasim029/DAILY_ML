@@ -11,31 +11,31 @@
 
 ### Machine Learning
 
-* [ ] Linear Regression
-* [ ] Logistic Regression
-* [ ] K-Nearest Neighbours
-* [ ] Decision Trees
-* [ ] Random Forest
-* [ ] K-Means Clustering
-* [ ] Support Vector Machines
+* [x] Linear Regression
+* [x] Logistic Regression
+* [x] K-Nearest Neighbours
+* [x] Decision Trees
+* [x] Random Forest
+* [x] K-Means Clustering
+* [x] Support Vector Machines
 * [ ] Gradient Boosting
 * [ ] Hyperparameter Tuning
 * [ ] Model Evaluation
-* [ ] Imbalanced Data
-* [ ] ML Pipelines
+* [x] Imbalanced Data
+* [x] ML Pipelines
 * [ ] Ensemble Methods
-* [ ] Feature Selection
+* [x] Feature Selection
 
 ### Deep Learning
 
-* [ ] Perceptrons
-* [ ] Neural Networks
-* [ ] Backpropagation
-* [ ] CNNs
-* [ ] RNNs
-* [ ] GRUs
-* [ ] LSTMs
-* [ ] PyTorch Fundamentals
+* [x] Perceptrons
+* [x] Neural Networks
+* [x] Backpropagation
+* [x] CNNs
+* [x] RNNs
+* [x] GRUs
+* [x] LSTMs
+* [x] PyTorch Fundamentals
 * [ ] Transformers
 * [ ] Vision Transformers
 
