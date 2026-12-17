@@ -41,44 +41,44 @@
 
 ### NLP & Transformers
 
-* [ ] Text Preprocessing
-* [ ] Tokenization
-* [ ] Word Embeddings
-* [ ] Attention
-* [ ] Self-Attention
-* [ ] Transformer Architecture
-* [ ] BERT
-* [ ] GPT
-* [ ] Positional Encoding
-* [ ] RoPE
-* [ ] Multi-Head Attention
-* [ ] Grouped-Query Attention
-* [ ] Flash Attention
-* [ ] RMSNorm
-* [ ] SwiGLU
-* [ ] Mixture of Experts
+* [X] Text Preprocessing
+* [X] Tokenization
+* [X] Word Embeddings
+* [X] Attention
+* [X] Self-Attention
+* [X] Transformer Architecture
+* [X] BERT
+* [X] GPT
+* [X] Positional Encoding
+* [X] RoPE
+* [X] Multi-Head Attention
+* [X] Grouped-Query Attention
+* [X] Flash Attention
+* [X] RMSNorm
+* [X] SwiGLU
+* [X] Mixture of Experts
 
 ### Large Language Models
 
 * [ ] LLM Architecture
 * [ ] Pretraining
-* [ ] Tokenization
+* [X] Tokenization
 * [ ] Context Windows
 * [ ] Scaling Laws
 * [ ] Supervised Fine-Tuning
 * [ ] Instruction Tuning
-* [ ] LoRA
-* [ ] QLoRA
+* [X] LoRA
+* [X] QLoRA
 * [ ] PEFT
 * [ ] RLHF
 * [ ] RLAIF
-* [ ] Prompt Engineering
+* [X] Prompt Engineering
 * [ ] LLM Reasoning
 
 ### RAG & AI Agents
 
 * [ ] Embeddings
-* [ ] Vector Databases
+* [X] Vector Databases
 * [ ] Basic RAG
 * [ ] Advanced RAG
 * [ ] RAG Evaluation
@@ -99,7 +99,7 @@
 * [ ] Monitoring
 * [ ] Observability
 * [ ] Efficient Inference
-* [ ] KV Cache
+* [X] KV Cache
 * [ ] Caching
 * [ ] Async Inference
 * [ ] AI Security
